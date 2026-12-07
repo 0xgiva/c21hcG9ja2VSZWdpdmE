@@ -12,41 +12,53 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Regiva =====
-[1]Regiva      |09:38:53 | 06-12-2026| login OK @zregiva | score=4240 rank=1296
-[1]Regiva      |09:38:53 | 06-12-2026| serverTime=2026-12-06T09:38:53.000Z local=2026-12-06T09:38:53.481Z
+[1]Regiva      |10:43:33 | 07-12-2026| login OK @zregiva | score=4290 rank=1273
+[1]Regiva      |10:43:33 | 07-12-2026| serverTime=2026-12-07T10:43:33.000Z local=2026-12-07T10:43:33.662Z
 --> [1]Regiva menjalankan: Claim Daily
-[1]Regiva      |09:38:55 | 06-12-2026| daily: OK +10 poin score=4250
---> [1]Regiva menjalankan: Auto All Tasks (4 pending)
-[1]Regiva      |09:38:56 | 06-12-2026| [1/4] 90759784 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"90759784-723f-4ac9-a7d5-eb1f061a5d9a","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212943914690540 | proof=https://x.com/zregiva/status/2129510421448527814
-[1]Regiva      |09:38:56 | 06-12-2026| delay 10s...
-[1]Regiva      |09:39:07 | 06-12-2026| [2/4] 0bf243ec (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"90759784-723f-4ac9-a7d5-eb1f061a5d9a","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212943914690540 | proof=https://x.com/zregiva/status/2129510510640297772
-[1]Regiva      |09:39:07 | 06-12-2026| delay 10s...
-[1]Regiva      |09:39:18 | 06-12-2026| [3/4] 32761448 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"90759784-723f-4ac9-a7d5-eb1f061a5d9a","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212943914690540 | proof=https://x.com/zregiva/status/2129510507730960079
-[1]Regiva      |09:39:18 | 06-12-2026| delay 10s...
-[1]Regiva      |09:39:30 | 06-12-2026| [4/4] e0a9bf49 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"90759784-723f-4ac9-a7d5-eb1f061a5d9a","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212943914690540 | proof=https://x.com/zregiva/status/2129510710543817873
-[1]Regiva      |09:39:30 | 06-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Regiva      |09:39:31 | 06-12-2026| [1/1] 90759784 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"90759784-723f-4ac9-a7d5-eb1f061a5d9a","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2129439146905407 | proof=https://x.com/zregiva/status/2129510577267124150
+[1]Regiva      |10:43:35 | 07-12-2026| daily: OK +10 poin score=4300
+--> [1]Regiva menjalankan: Auto All Tasks (10 pending)
+[1]Regiva      |10:43:36 | 07-12-2026| [1/10] 505110c6 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"505110c6-5bfe-4421-9134-66fbb91e2eb3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212987730392898 | proof=https://x.com/zregiva/status/2129889037507070465
+[1]Regiva      |10:43:36 | 07-12-2026| delay 10s...
+[1]Regiva      |10:43:48 | 07-12-2026| [2/10] 6a967d73 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"505110c6-5bfe-4421-9134-66fbb91e2eb3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212987730392898 | proof=https://x.com/zregiva/status/2129889311474889803
+[1]Regiva      |10:43:48 | 07-12-2026| delay 10s...
+[1]Regiva      |10:43:59 | 07-12-2026| [3/10] 2c9d022a (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"505110c6-5bfe-4421-9134-66fbb91e2eb3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212987730392898 | proof=https://x.com/zregiva/status/2129889238836117949
+[1]Regiva      |10:43:59 | 07-12-2026| delay 10s...
+[1]Regiva      |10:44:11 | 07-12-2026| [4/10] 55982424 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"505110c6-5bfe-4421-9134-66fbb91e2eb3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212987730392898 | proof=https://x.com/zregiva/status/2129889387586604834
+[1]Regiva      |10:44:11 | 07-12-2026| delay 10s...
+[1]Regiva      |10:44:22 | 07-12-2026| [5/10] 233dd528 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"505110c6-5bfe-4421-9134-66fbb91e2eb3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212987730392898 | proof=https://x.com/zregiva/status/2129889422461934782
+[1]Regiva      |10:44:22 | 07-12-2026| delay 10s...
+[1]Regiva      |10:44:34 | 07-12-2026| [6/10] 287ba7b3 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"505110c6-5bfe-4421-9134-66fbb91e2eb3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212987730392898 | proof=https://x.com/zregiva/status/2129889206101996342
+[1]Regiva      |10:44:34 | 07-12-2026| delay 10s...
+[1]Regiva      |10:44:45 | 07-12-2026| [7/10] f630767f (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"505110c6-5bfe-4421-9134-66fbb91e2eb3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212987730392898 | proof=https://x.com/zregiva/status/2129889469188669863
+[1]Regiva      |10:44:45 | 07-12-2026| delay 10s...
+[1]Regiva      |10:44:57 | 07-12-2026| [8/10] 6b35f643 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"505110c6-5bfe-4421-9134-66fbb91e2eb3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212987730392898 | proof=https://x.com/zregiva/status/2129889459145013339
+[1]Regiva      |10:44:57 | 07-12-2026| delay 10s...
+[1]Regiva      |10:45:08 | 07-12-2026| [9/10] 37988698 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"505110c6-5bfe-4421-9134-66fbb91e2eb3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212987730392898 | proof=https://x.com/zregiva/status/2129889679176970523
+[1]Regiva      |10:45:08 | 07-12-2026| delay 10s...
+[1]Regiva      |10:45:20 | 07-12-2026| [10/10] 4242165a (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"505110c6-5bfe-4421-9134-66fbb91e2eb3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212987730392898 | proof=https://x.com/zregiva/status/2129889387947965275
+[1]Regiva      |10:45:20 | 07-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Regiva      |10:45:21 | 07-12-2026| [1/1] 505110c6 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"505110c6-5bfe-4421-9134-66fbb91e2eb3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2129877303928987 | proof=https://x.com/zregiva/status/2129889641298329535
 --> [1]Regiva menjalankan: Watch Anime
-[1]Regiva      |09:39:31 | 06-12-2026| watch: semua video sudah completed
+[1]Regiva      |10:45:21 | 07-12-2026| watch: semua video sudah completed
 --> [1]Regiva menjalankan: Read Article
-[1]Regiva      |09:39:32 | 06-12-2026| news: 38/38 artikel selesai dibaca
-[1]Regiva      |09:39:33 | 06-12-2026| mint eligibility: {"userId":"1927169529194401792","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@zregiva","status":"submitted","revision":"9197674b-7088-4b39-8b6b-c2a34d46d19c",
-[1]Regiva      |09:39:33 | 06-12-2026| news: semua artikel sudah dibaca
+[1]Regiva      |10:45:22 | 07-12-2026| news: 38/38 artikel selesai dibaca
+[1]Regiva      |10:45:22 | 07-12-2026| mint eligibility: {"userId":"1927169529194401792","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@zregiva","status":"submitted","revision":"9197674b-7088-4b39-8b6b-c2a34d46d19c",
+[1]Regiva      |10:45:22 | 07-12-2026| news: semua artikel sudah dibaca
 --> [1]Regiva menjalankan: Quiz Anime
 --> [1]Regiva menjalankan: Music Missions (realtime, bisa lama!)
-[1]Regiva      |09:39:34 | 06-12-2026| music: kedua misi sudah tercapai, stop
-[1]Regiva      |09:39:34 | 06-12-2026| mission music-listens-10: sudah diklaim
-[1]Regiva      |09:39:34 | 06-12-2026| mission music-minutes-30: sudah diklaim
-[1]Regiva      |09:39:34 | 06-12-2026| mission anime-completed-3: sudah diklaim
+[1]Regiva      |10:45:24 | 07-12-2026| music: kedua misi sudah tercapai, stop
+[1]Regiva      |10:45:24 | 07-12-2026| mission music-listens-10: sudah diklaim
+[1]Regiva      |10:45:24 | 07-12-2026| mission music-minutes-30: sudah diklaim
+[1]Regiva      |10:45:24 | 07-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Regiva menjalankan: Claim Missions
-[1]Regiva      |09:39:35 | 06-12-2026| mission music-listens-10: sudah diklaim
-[1]Regiva      |09:39:35 | 06-12-2026| mission music-minutes-30: sudah diklaim
-[1]Regiva      |09:39:35 | 06-12-2026| mission anime-completed-3: sudah diklaim
+[1]Regiva      |10:45:24 | 07-12-2026| mission music-listens-10: sudah diklaim
+[1]Regiva      |10:45:24 | 07-12-2026| mission music-minutes-30: sudah diklaim
+[1]Regiva      |10:45:24 | 07-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Regiva menjalankan: Check Eligibility
 
 --- eligibility [1]Regiva ---
-  @zregiva | score=4240 rank=1296
-  tasks    [###########---------] 5/9
+  @zregiva | score=4290 rank=1273
+  tasks    [#######-------------] 5/15
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -57,17 +69,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Regiva menjalankan: Read Manga
-[1]Regiva      |09:39:37 | 06-12-2026| manga: 0/13 chapter belum completed
+[1]Regiva      |10:45:27 | 07-12-2026| manga: 0/13 chapter belum completed
 --> [1]Regiva menjalankan: Get Gift
-[1]Regiva      |09:39:39 | 06-12-2026| gift: 3/12 belum diterima
-[1]Regiva      |09:39:39 | 06-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Regiva      |09:39:42 | 06-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Regiva      |09:39:44 | 06-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Regiva      |10:45:29 | 07-12-2026| gift: 3/12 belum diterima
+[1]Regiva      |10:45:29 | 07-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Regiva      |10:45:32 | 07-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Regiva      |10:45:34 | 07-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Regiva menjalankan: Setup Profile
-[1]Regiva      |09:39:46 | 06-12-2026| profile: bio="https://x.com/zregiva" fav=kagura rewardAt=1791687970
-[1]Regiva      |09:39:46 | 06-12-2026| profile: bonus sudah diklaim, skip
+[1]Regiva      |10:45:37 | 07-12-2026| profile: bio="https://x.com/zregiva" fav=kagura rewardAt=1791687970
+[1]Regiva      |10:45:37 | 07-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Regiva menjalankan: Bind Wallet
-[1]Regiva      |09:39:47 | 06-12-2026| wallet: sudah terikat A5bJ7i2V7m... (solana)
+[1]Regiva      |10:45:38 | 07-12-2026| wallet: sudah terikat A5bJ7i2V7m... (solana)
 
 == RINGKASAN ==
-- Regiva: daily=claimed | tasks OK 5/5 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Regiva: daily=claimed | tasks OK 11/11 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
